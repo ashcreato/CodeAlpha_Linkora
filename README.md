@@ -113,6 +113,17 @@ While working on this project, I got to practice:
 - Managing URL data and tracking link clicks.
 - Using Git and GitHub to manage and upload my project.
 
+## Screenshots
+
+### Home Page
+![Linkora Home Page](screenshots/home.png)
+
+### Dashboard
+![Linkora Dashboard](screenshots/dashboard.png)
+
+### Analytics
+![Linkora Analytics](screenshots/analytics.png)
+
 ## About Me
 
 **Aashi Verma**
